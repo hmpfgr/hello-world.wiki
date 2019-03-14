@@ -1,0 +1,1 @@
+The script automatically create VRay Meshes out of selected objects
