@@ -1,0 +1,1 @@
+The script replaces the hierarchy of a selected object by a file.
